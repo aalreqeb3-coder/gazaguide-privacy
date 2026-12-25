@@ -2,21 +2,181 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>سياسة الخصوصية - GazaGuide</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سياسة الخصوصية — دليل غزة (GazaGuide)</title>
   <style>
-    body{font-family:system-ui,-apple-system,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;line-height:1.7;color:#111}
-    h1,h2{color:#0f4c46}
+    :root {
+      --bg: #f4f8f7;
+      --card: #ffffff;
+      --primary: #0f4c46;
+      --primary-dark: #09322e;
+      --accent: #d97706;
+      --text: #182221;
+      --muted: #566866;
+      --border: #dfeae8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+    }
+    header {
+      background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+      color: #fff;
+      padding: 44px 20px;
+      border-bottom: 4px solid var(--accent);
+    }
+    .wrap {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      font-weight: 800;
+    }
+    .meta {
+      margin: 0;
+      color: #dcebe9;
+      font-size: 14px;
+    }
+    main {
+      padding: 28px 0 48px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 24px rgba(15, 76, 70, 0.05);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      color: var(--primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    h2::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+    p { margin: 0 0 10px; }
+    p:last-child { margin-bottom: 0; }
+    ul {
+      margin: 8px 0 0;
+      padding-right: 20px;
+    }
+    li { margin-bottom: 6px; }
+    .notice {
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      color: #78350f;
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 14px;
+      margin-top: 12px;
+    }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 12px 20px 36px;
+    }
+    a { color: var(--primary); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
-  <h1>سياسة الخصوصية — GazaGuide</h1>
-  <p>آخر تحديث: ديسمبر 2026</p>
-  <h2>البيانات التي نجمعها</h2>
-  <p>نستخدم خدمات Firebase (المصادقة، قاعدة البيانات الفورية Realtime Database، وFirestore) لإدارة الحسابات وعرض الأنشطة والمنشورات حسب المنطقة.</p>
-  <h2>مشاركة البيانات وحذفها</h2>
-  <p>لا نبيع بياناتك لأطراف ثالثة. يمكنك طلب تعديل بياناتك أو حذف حسابك عبر التواصل معنا.</p>
-  <h2>التواصل</h2>
-  <p>البريد الإلكتروني للدعم: support@gazaguide.example</p>
+  <header>
+    <div class="wrap">
+      <div class="badge">ps.ucas.gazaguide</div>
+      <h1>سياسة الخصوصية — دليل غزة (GazaGuide)</h1>
+      <p class="meta">آخر تحديث: 25 ديسمبر 2026 • سارية على جميع إصدارات التطبيق</p>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="card">
+        <h2>1. نظرة عامة</h2>
+        <p>
+          يحترم تطبيق <strong>دليل غزة (GazaGuide)</strong> خصوصية مستخدميه وأصحاب الأنشطة التجارية، ويلتزم بحماية البيانات الشخصية وفق المعايير المعتمدة في خدمات Google وFirebase. توضح هذه السياسة نوع البيانات التي نجمعها، وكيفية استخدامها، وحقوقك في التحكم بها.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>2. البيانات التي نجمعها</h2>
+        <ul>
+          <li><strong>بيانات الحساب والمصادقة:</strong> البريد الإلكتروني، الاسم الظاهر، أو بيانات تسجيل الدخول عبر Google (Firebase Authentication وGoogle Play Services Auth).</li>
+          <li><strong>بيانات الملف الشخصي والنشاط:</strong> النبذة التعريفية، المنطقة المختارة، معلومات المحلات أو الأنشطة التجارية، والمنشورات أو الصور أو الفيديوهات التي تختار نشرها.</li>
+          <li><strong>بيانات التشغيل والتشخيص:</strong> معلومات تقنية أساسية (مثل نوع الجهاز، إصدار النظام، وسجلات الأعطال) لتحسين الاستقرار ومنع إساءة الاستخدام.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. كيف نستخدم البيانات</h2>
+        <ul>
+          <li>إنشاء الحسابات وإدارة الجلسات وتسجيل الدخول بأمان.</li>
+          <li>عرض الأدلة، المحلات، العروض، والمنشورات المرتبطة بالمناطق الجغرافية.</li>
+          <li>تمكين أصحاب المحلات من إدارة أنشطتهم والتفاعل مع المستخدمين.</li>
+          <li>تحسين الأداء، إصلاح الأعطال، والامتثال لمتطلبات الأمان.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. الخدمات الخارجية والمشاركة</h2>
+        <p>
+          لا نقوم ببيع بيانات المستخدمين أو تأجيرها لأطراف ثالثة. نعتمد على بنية تحتية موثوقة تشمل <strong>Firebase Authentication</strong> و<strong>Cloud Firestore</strong> و<strong>Realtime Database</strong> لتخزين ومعالجة البيانات ضمن نطاق المشروع.
+        </p>
+        <p>
+          قد يحتوي التطبيق على روابط أو أزرار تفتح تطبيقات خارجية (مثل واتساب أو المتصفح للتواصل والإعلانات)، وتخضع تلك المنصات لسياسات الخصوصية الخاصة بها.
+        </p>
+      </section>
+
+      <section class="card">
+        <h2>5. الاحتفاظ بالبيانات وحقوقك</h2>
+        <p>
+          نحتفظ بالبيانات طالما كان الحساب نشطاً أو حسب الحاجة لتقديم الخدمة. يحق لك تعديل بيانات ملفك الشخصي من داخل التطبيق، أو طلب حذف حسابك وبياناتك المرتبطة به عبر التواصل معنا.
+        </p>
+        <div class="notice">
+          لحذف الحساب أو الاستفسار عن الخصوصية، أرسل رسالة تتضمن البريد المرتبط بحسابك مع العنوان: <strong>طلب حذف بيانات — GazaGuide</strong>.
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>6. الأمان وتحديثات السياسة</h2>
+        <p>
+          نطبق ضوابط وصول ومصادقة لحماية البيانات أثناء النقل والتخزين. قد نحدّث هذه السياسة من وقت لآخر لتعكس تحسينات التطبيق أو المتطلبات التنظيمية، وسيظهر تاريخ التحديث الجديد في أعلى الصفحة.
+        </p>
+        <p>
+          للتواصل والدعم: <a href="mailto:support@gazaguide.ps">support@gazaguide.ps</a>
+        </p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    © 2026 GazaGuide — جميع الحقوق محفوظة.
+  </footer>
 </body>
 </html>
